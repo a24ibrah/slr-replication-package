@@ -1,0 +1,143 @@
+CiteKey,Year,Authors,Title,Venue
+Ibrahim2026AMCP,2026,Ahmed F. Ibrahim,A Multi-Agent Consensus Protocol for Stable Software Remodularization,arXiv preprint arXiv:2605.04188
+Jia2025,2026,"Jia, Zhian and Chi, Ming and Liu, Zhi-Wei and Xu, Jing-Zhe",Consensus Analysis and Convergence Rate Optimization for Open Multiagent Systems,IEEE Transactions on Cybernetics
+Kim2025,2025,"Kim, Donghae and Akella, Maruthi R.",Trust-Based Sequential Monotonic Concession Protocol for Two-Player Task Negotiation,IEEE Transactions on Automation Science and Engineering
+Fu2023,2025,Junjie Fu and Xin Wu,A Cutting-Surface Consensus Approach for Distributed Robust Optimization of Multi-Agent Systems,IEEE Trans. Automatic Control
+Rochimah2025,2025,Siti Rochimah and Titin Hadiningrum and B. Mardiana and Daniel Siahaan and Rizal Akbar and Ary Mazharuddin Shiddiqi,A Maintainability Framework to Ensure the Software Quality in Object-Oriented Programming,IEEE Access
+Li2025,2025,Yilin Li and Song Han and Sibo Wang and Ming Wang and Renzi Meng,Collaborative Evolution of Intelligent Agents in Large-Scale Microservice Systems,arXiv preprint arXiv:2508.20508
+Mohammad2025,2025,Y. Mohammad,Tackling the Protocol Problem in Automated Negotiation,Proc. 24th Int. Conference on Autonomous Agents and Multiagent Systems (AAMAS)
+Wallner2025,2025,S. Wallner and R. Heininger and C. Stary,"Towards Human-Centric, Traceable Negotiation Mechanisms for Sharing Autonomy in Multi-Agent Systems",Processes
+Sellami2025,2025,K. Sellami and M. A. Saied,MonoEmbed: Enhancing LLM Representations for Monolith to Microservices Decomposition Through Contrastive Learning,Empirical Software Engineering
+Choudhry2025,2025,A. Choudhry and K. Singh,Gen AI-Powered Applications Modernization,2025 4th OPJU International Technology Conference (OTCON) on Smart Computing for Innovation and Advancement in Industry 5.0
+Gundla2025,2025,Santosh Gundla,AI-Assisted Legacy Modernization: Automating Monolith-to-Microservice Decomposition,International Journal of Networks and Security
+Yuste2024,2024,J. Yuste and E. G. Pardo and A. Duarte,General Variable Neighborhood Search for the Optimization of Software Quality,Computers \& Operations Research
+Mann2024,2024,A. Mann and S. Swift and M. Arzoky,Applying Graph Partitioning-Based Seeding Strategies to Software Modularisation,Lecture Notes in Computer Science
+Kim2024,2024,"Kim, Donghae and Akella, Maruthi R.",2024 American Control Conference (ACC),2024 American Control Conference (ACC)
+Zou2024,2024,"Zou, Wencheng and Zhou, Jiantao",A Novel Neural-Network-Based Consensus Protocol of Nonlinear Multiagent Systems,IEEE Transactions on Automatic Control
+Zegers2024,2024,Federico M. Zegers and Sean Phillips,Consensus over Clustered Networks Using Intermittent and Asynchronous Output Feedback,arXiv preprint arXiv:2408.11752
+Qian2024,2024,Y. Qian and S. Yao and T. Wu and Y. Huang and L. Zeng,Improved Selective Deep-Learning-Based Clustering Ensemble,Applied Sciences
+Rezk2024,2024,S. Rezk and K. Selim,Metaheuristic-Based Ensemble Learning: An Extensive Review of Methods and Applications,Neural Computing and Applications
+Wani2024,2024,A. Wani,Comprehensive Analysis of Clustering Algorithms: Exploring Limitations and Innovative Solutions,PeerJ Computer Science
+Tao2024,2024,H. Tao and Q. Cao and H. Chen and Y. Li and X. Niu and T. Wang and Z. Geng and S. Shang,Software Defect Prediction Method Based on Clustering Ensemble Learning,IET Software
+Assuncao2024TOSEM,2024,Wesley K. G. Assun{\c{c}}{\~a}o and Luciano Marchezan and Lawrence Arkoh and Alexander Egyed and Rudolf Ramler,"Contemporary Software Modernization: Strategies, Driving Forces, and Research Opportunities",ACM Trans. Software Engineering and Methodology
+Meng2024EvolutionAware,2024,Feng Meng and Yifei Wang and Chun Yong Chong and Hai Yu and Zhihong Zhu,Evolution-Aware Constraint Derivation Approach for Software Remodularization,ACM Trans. Software Engineering and Methodology
+Meng2024ReferenceModel,2024,Feng Meng and Hai Yu and Chun Yong Chong and Yifei Wang and Zhihong Zhu,Automated Construction of Reference Model for Software Remodularization Through Software Evolution,Journal of Software: Evolution and Process
+Meng2024CLUE,2024,Feng Meng and Yifei Wang and Chun Yong Chong and Hai Yu and Zhihong Zhu,CLUE: Customizing Clustering Techniques Using Machine Learning for Software Modularization,Proc. 15th Asia-Pacific Symposium on Internetware
+Pourasghar2024,2024,Bahareh Pourasghar and Habib Izadkhah and Mehran Akhtari,Beyond Cohesion and Coupling: Integrating Control Flow in Software Modularization Process for Better Code Comprehensibility,ACM Trans. Software Engineering and Methodology
+Pisch2024,2024,Eliane Pisch and Yuanfang Cai and Rick Kazman and Jason Lefever and Hongzhou Fang,M-score: An Empirically Derived Software Modularity Metric,Proc. 18th ACM/IEEE Int. Symposium on Empirical Software Engineering and Measurement
+Alhanahnah2024,2024,Mohannad Alhanahnah and Yazan Boshmaf and Benoit Baudry,DepsRAG: Towards Agentic Reasoning and Planning for Software Dependency Management,arXiv preprint arXiv:2405.20455
+Yoshino2024,2024,H. Yoshino and K. Fujita,Clustering-Based Approach to Strategy Selection for Meta-Strategy in Automated Negotiation,Proc. 16th Int. Conference on Agents and Artificial Intelligence (ICAART)
+He2024,2024,J. He and C. Treude and D. Lo,"LLM-Based Multi-Agent Systems for Software Engineering: Literature Review, Vision, and the Road Ahead",ACM Trans. Software Engineering and Methodology
+Saucedo2024,2024,A. Saucedo and G. Rodr{\'i}guez,Migration of Monolithic Systems to Microservices Using AI: A Systematic Mapping Study,Proc. XXVII Ibero-American Conference on Software Engineering (CIbSE)
+Tan2024,2024,Angel Tan and Chun Yong Chong and Aldeida Aleti,REARRANGE: Effort Estimation Approach for Software Clustering-Based Remodularisation,Information and Software Technology
+Agarwal2024,2024,Sushant Agarwal and Sridhar Chimalakonda and Sanjana Krishnan and Varun Kanvar and Sapan Shah,Tutorial Report on Legacy Software Modernization: A Journey From Non-AI to Generative AI Approaches,Proc. 17th Innovations in Software Engineering Conference
+Arasteh2023,2023,Bahman Arasteh and Amir Seyyedabbasi and Jawad Rasheed and Adnan M. Abu-Mahfouz,Program Source-Code Re-Modularization Using a Discretized and Modified Sand Cat Swarm Optimization Algorithm,Symmetry
+Arasteh2022Chaos,2023,Bahman Arasteh,Clustered design-model generation from a program source code using chaos-based metaheuristic algorithms,Neural Computing and Applications
+Gupta2023,2023,Nisha Gupta and Sandeep Kumar and Vishal Gupta and Surbhi Vijh,Novel Automatic Approach Using Modified Differential Evaluation to Software Module Clustering Problem,SN Computer Science
+Kang2023,2023,Yan Kang and Wenyuan Xie and Xinchao Wang and Hongbin Wang and Xiaoli Wang and Jinyang Li,MOPISDE: A Collaborative Multi-Objective Information-Sharing DE Algorithm for Software Clustering,Expert Systems with Applications
+Yang2023,2023,Tai-Lin Yang and Chin-Yu Huang,Improving Software Modularization Quality Through the Use of Multi-Pattern Modularity Clustering Algorithm,"Proc. IEEE 23rd Int. Conference on Software Quality, Reliability, and Security (QRS)"
+Pace2023,2023,Jorge Andr{\'e}s D{\'i}az Pace and Santiago A. Vidal and Antonela Tommasel and Sebastian Frank and Andr{\'e} van Hoorn,Can Multi-Agent Consensus Improve Quality Tradeoffs in Software Architecture Optimization?,Proc. Conferencia Iberoamericana de Software Engineering
+Duan2023,2023,Shuqian Duan and Zhen Yu and Haijun Jiang and Dingjiang Ouyang,Fixed-Time Cluster Consensus for Multi-Agent Systems with Objective Optimization on Directed Networks,Journal of Systems Science and Complexity
+Duan2022,2023,Shuqian Duan and Zhen Yu and Dong Huang and Haijun Jiang,Distributed Fixed-Time Cluster Optimisation for Multi-Agent Systems,International Journal of Systems Science
+Liu2023,2023,W. Liu and J. Zhu and F. Chiclana,Large-Scale Group Consensus Hybrid Strategies with Three-Dimensional Clustering Optimisation Based on Normal Cloud Models,Information Fusion
+Almogahed2023b,2023,Abdullah Almogahed and Mazni Omar and Nur Haryani Zakaria and Ghulam Muhammad and Saeed Alqahtani,Revisiting Scenarios of Using Refactoring Techniques to Improve Software Systems Quality,IEEE Access
+Shan2023,2023,Yu Shan and Shuang Li and Fuxian Li and Yan Cui and Mingyu Chen,Dual-Level Clustering Ensemble Algorithm with Three Consensus Strategies,Scientific Reports
+Naveen2023,2023,Naveen and Ravinder Singh and Amit Rathee,Improving Software Modularity Using Software Remodularization: Challenges and Opportunities,ITM Web of Conferences
+Abadeh2023,2023,Mohammad Naderi Abadeh and Mostafa Mirzaie,An Empirical Analysis for Software Robustness Vulnerability in Terms of Modularity Quality,Systems Engineering
+Almogahed2023a,2023,Abdullah Almogahed and Hairulnizam Mahdin and Mazni Omar and Nur Haryani Zakaria and Yuantao Gu and Mohammed A. Al-Masni and Yaser Saif,A Refactoring Categorization Model for Software Quality Improvement,PLOS ONE
+Tan2023,2023,Angel Tan and Chun Yong Chong and Aldeida Aleti,Closing the Loop for Software Remodularisation -- REARRANGE: An Effort Estimation Approach for Software Clustering-Based Remodularisation,Proc. IEEE/ACM 45th Int. Conference on Software Engineering: Companion (ICSE-Companion)
+Arasteh2022GrayWolf,2022,Bahman Arasteh and Morteza Abdi and Asgarali Bouyer,Program Source Code Comprehension by Module Clustering Using Combination of Discretized Gray Wolf and Genetic Algorithms,Advances in Engineering Software
+Arasteh2022Shuffled,2022,Bahman Arasteh and M. Karimi and Reza Sadegi,"D\""uzen: Generating the Structural Model from the Software Source Code Using Shuffled Frog Leaping Algorithm",Neural Computing and Applications
+Chen2022,2022,Yuan Chen and Chin-Yu Huang and Tai-Lin Yang,Using Multi-Pattern Clustering Methods to Improve Software Maintenance Quality,IET Software
+Prajapati2022,2022,Amar Prajapati and Anshu Parashar and Amit Rathee,Multi-Dimensional Information-Driven Many-Objective Software Remodularization Approach,Frontiers of Computer Science
+Sharma2022a,2022,Deepak Sharma and Sonia Lohchab,Search Based Software Modularization Using Evolution Algorithm,NeuroQuantology
+Sharma2022b,2022,Deepak Sharma and Sonia Lohchab,A Search-Based Approach on Metaheuristic Algorithm for Software Modularization to Optimize Software Modularity,Proc. 6th Int. Conference on Computing Methodologies and Communication (ICCMC)
+Teymourian2022,2022,N. Teymourian and Habib Izadkhah and Ayaz Isazadeh,A Fast Clustering Algorithm for Modularization of Large-Scale Software Systems,IEEE Trans. Software Engineering
+Yuste2022,2022,J. Yuste and A. Duarte and E. G. Pardo,An Efficient Heuristic Algorithm for Software Module Clustering Optimization,Journal of Systems and Software
+Fedorov2022,2022,Eugene Fedorov and Olga Nechyporenko,Modeling of Negotiations Between Supply Chain Participants Based on a Multi-Agent System (keynote),International Workshop on Intelligent Information Technologies \& Systems of Information Security
+Amirkhani2021,2022,Abdollah Amirkhani and Amir Hossein Barshooi,Consensus in Multi-Agent Systems: A Review,Artificial Intelligence Review
+Haddock2021,2022,Jamie Haddock and Benjamin Jarman and Chen Yap,Paving the Way for Consensus: Convergence of Block Gossip Algorithms,IEEE Transactions on Information Theory
+Shang2022,2022,"Shang, Yilun",Resilient Cluster Consensus of Multiagent Systems,"IEEE Transactions on Systems, Man, and Cybernetics: Systems"
+Dong2022,2022,"Dong, Shanling and Chen, Guanrong and Liu, Meiqin and Wu, Zheng-Guang",Intermittent Cluster Consensus Control of Multiagent Systems From a Static/Dynamic Output Approach,"IEEE Transactions on Systems, Man, and Cybernetics: Systems"
+Ibrahim2022,2022,"Ibrahim, Ahmed and Hassanien, Rokaya",Homogenous and Heterogenous Parallel Clustering: An Overview,arXiv.org
+Zhou2022,2022,Peng Zhou and Xin Wang and Liang Du and Xuejun Li,Clustering Ensemble via Structured Hypergraph Learning,Information Fusion
+Zamli2021,2021,Kamal Z. Zamli and M. Kader,Chaotic Map Initializations with Tiki-Taka Algorithm for Software Remodularization Problem,Human-Centered Technology for a Better Tomorrow
+Zhao2020,2021,M. Zhao and C. Peng and Q. Han and X. Zhang,Cluster Consensus of Multiagent Systems With Weighted Antagonistic Interactions,IEEE Trans. Cybernetics
+Banerjee2021,2021,Ankita Banerjee and Anil Kumar Pujari and Chhabi Rani Panigrahi and Bibudhendu Pati and Suvendu Chandan Nayak and Tien-Hsiung Weng,A New Method for Weighted Ensemble Clustering and Coupled Ensemble Selection,Connection Science
+Schroder2021,2021,"Christian Schr\""{o}der and Arjan Van Der Feltz and Annibale Panichella and Maur\'{i}cio Aniche",Search-Based Software Re-Modularization: A Case Study at Adyen,Proc. IEEE/ACM 43rd Int. Conf. on Software Engineering: Software Engineering in Practice (ICSE-SEIP)
+Aghdasifam2020,2020,Mahdi Aghdasifam and Habib Izadkhah and Ayaz Isazadeh,A New Metaheuristic-Based Hierarchical Clustering Algorithm for Software Modularization,Complexity
+Arasteh2020,2020,Bahman Arasteh and Reza Sadegi and Keyvan Arasteh,ARAZ: A Software Modules Clustering Method Using the Combination of Particle Swarm Optimization and Genetic Algorithms,Intelligent Decision Technologies
+Janvattanavong2020,2020,P. Janvattanavong and P. Muenchaisri,Software Remodularization Using Tabu Search,Proc. 2020 Int. Conf. on Internet Computing for Science and Engineering
+Pourasghar2020,2020,Bahareh Pourasghar and Habib Izadkhah and Ayaz Isazadeh and Shahriar Lotfi,A Graph-Based Clustering Algorithm for Software Systems Modularization,Information and Software Technology
+Grachev2020,2020,"Grachev, Sergey and Skobelev, Petr and Mayorov, Igor and Simonova, Elena",Adaptive Clustering through Multi-Agent Technology: Development and Perspectives,Mathematics
+Doostmohammadian2020,2020,"Doostmohammadian, Mohammadreza",Single-Bit Consensus With Finite-Time Convergence: Theory and Applications,IEEE Transactions on Aerospace and Electronic Systems
+Yaghoubi2020,2020,Z. Yaghoubi and H. Talebi,Cluster Consensus for Nonlinear Multi-Agent Systems,Journal of Intelligent \& Robotic Systems
+Zhou2020,2020,Peng Zhou and Liang Du and Xinwang Liu and Yi-Dong Shen and Mingyu Fan and Xuejun Li,Self-Paced Clustering Ensemble,IEEE Trans. Neural Networks and Learning Systems
+Alwis2020,2020,Amila De Alwis and Alistair Barros and Colin Fidge and Artem Polyvyanyy,Remodularization Analysis for Microservice Discovery Using Syntactic and Semantic Clustering,Proc. 32nd Int. Conf. Advanced Information Systems Engineering (CAiSE)
+Sarhan2020,2020,Qusai Sarhan and Bestoun S. Ahmed and Miroslav Bures and Kamal Z. Zamli,Software Module Clustering: An In-Depth Literature Analysis,IEEE Trans. Software Engineering
+Li2020,2020,J. Li and A. Yamini,Clustering-Based Software Modularisation Models for Resource Management in Enterprise Systems,Enterprise Information Systems
+Mezgebe2019,2020,T. Mezgebe and H. Haouzi and G. Demesure and R. Pannequin and A. Thomas,Multi-Agent Systems Negotiation to Deal with Dynamic Scheduling in Disturbed Industrial Context,Journal of Intelligent Manufacturing
+Hatami2019,2019,E. Hatami and Bahman Arasteh,An Efficient and Stable Method to Cluster Software Modules Using Ant Colony Optimization Algorithm,The Journal of Supercomputing
+Mu2019,2019,Lin Mu and Vijayan Sugumaran and Fangyi Wang,A Hybrid Genetic Algorithm for Software Architecture Re-Modularization,Information Systems Frontiers
+Prajapati2019,2019,Amar Prajapati and Jitender Kumar Chhabra,Information-Theoretic Remodularization of Object-Oriented Software Systems,Information Systems Frontiers
+R2019,2019,B. R and Kumudha Raimond and J. Lovesum,A Novel Approach for Automatic Remodularization of Software Systems Using Extended Ant Colony Optimization Algorithm,Information and Software Technology
+Varghese2019,2019,B. Varghese and Kumudha Raimond and J. Lovesum,An Integrated Method for Improving Remodularization in Software Systems Using Probability Method,International Journal of Innovative Technology and Exploring Engineering
+Zamli2019,2019,Kamal Z. Zamli and Fakhrud Din and Nasser Ramli and Bestoun S. Ahmed,Software Module Clustering Based on the Fuzzy Adaptive Teaching Learning Based Optimization Algorithm,Advances in Intelligent Systems and Computing
+AldanaLopez2018,2019,R. Aldana-L{\'{o}}pez and D. G{\'{o}}mez-Guti{\'{e}}rrez and M. Defoort and J. D. S{\'{a}}nchez-Torres and A. J. Mu{\~{n}}oz-V{\'{a}}zquez,A Class of Robust Consensus Algorithms with Predefined-Time Convergence Under Switching Topologies,International Journal of Robust and Nonlinear Control
+Mahouachi2018,2018,Rim Mahouachi,Search-Based Cost-Effective Software Remodularization,Journal of Computer Science and Technology
+Prajapati2018,2018,Amar Prajapati and Jitender Kumar Chhabra,MaDHS: Many-Objective Discrete Harmony Search to Improve Existing Package Design,Computational Intelligence
+Prajapati2018b,2018,Amar Prajapati and Jitender Kumar Chhabra,TA-ABC: Two-Archive Artificial Bee Colony for Multi-Objective Software Module Clustering Problem,Journal of Intelligent Systems
+Rathee2018,2018,Amit Rathee and Jitender Kumar Chhabra,"Clustering for Software Remodularization by Using Structural, Conceptual and Evolutionary Features",Journal of Universal Computer Science
+Alqurashi2018,2018,Tahani Alqurashi,Clustering Ensemble Method,International Journal of Machine Learning and Cybernetics
+Lin2018,2018,P. Lin and Y. Wang and H. Qi and Y. Hong,Distributed Consensus-Based K-Means Algorithm in Switching Multi-Agent Networks,Journal of Systems Science and Complexity
+Huang2016Locally,2018,Dong Huang and Chang-Dong Wang and Jian-Huang Lai,Locally Weighted Ensemble Clustering,IEEE Trans. Cybernetics
+Jeub2017,2018,Lucas G. S. Jeub and Olaf Sporns and Santo Fortunato,Multiresolution Consensus Clustering in Networks,Scientific Reports
+Paixao2018,2018,Matheus Paix{\~a}o and Mark Harman and Yuanyuan Zhang and Yijun Yu,An Empirical Study of Cohesion and Coupling: Balancing Optimization and Disruption,IEEE Trans. Evolutionary Computation
+Hall2018,2018,Mark Hall and Neil Walkinshaw and Phil McMinn,Effectively Incorporating Expert Knowledge in Automated Software Remodularisation,IEEE Trans. Software Engineering
+Fleck2017,2017,Michael Fleck and Javier Troya and Marouane Kessentini and Manuel Wimmer and Bader Alkhazi,Model Transformation Modularization as a Many-Objective Optimization Problem,IEEE Trans. Software Engineering
+Monteserin2017,2017,"Monteserin, Ariel and D{\'i}az-Pace, J. Andr{\'e}s and Gatti, Ignacio and Schiaffino, Silvia",Agent Negotiation Techniques for Improving Quality-Attribute Architectural Tradeoffs,Advances in Practical Applications of Cyber-Physical Multi-Agent Systems: The PAAMS Collection
+Rago2017,2017,"Rago, Alejandro and Vidal, Santiago and Diaz-Pace, J. Andres and Frank, Sebastian and van Hoorn, Andr\'{e}",Distributed quality-attribute optimization of software architectures,"Proc. 11th Brazilian Symposium on Software Components, Architectures, and Reuse (SBCARS)"
+Huang2016Agent,2017,Jie Huang and Jing Liu and Xin Yao,A Multi-Agent Evolutionary Algorithm for Software Module Clustering Problems,Soft Computing
+Prajapati2017,2017,Amar Prajapati and Jitender Kumar Chhabra,Improving Modular Structure of Software System Using Structural and Lexical Dependency,Information and Software Technology
+Morsali2017,2017,F. Morsali and M. R. Keyvanpour,Search-Based Software Module Clustering Techniques: A Review Article,Proc. IEEE 4th Int. Conf. Knowledge-Based Engineering and Innovation (KBEI)
+Kumari2016,2016,Ch. Kumari and K. Srinivas,Hyper-Heuristic Approach for Multi-Objective Software Module Clustering,Journal of Systems and Software
+Prajapati2016,2016,Amar Prajapati and Jitender Kumar Chhabra,Harmony Search Based Remodularization for Object-Oriented Software Systems,"Computer Languages, Systems \& Structures"
+Terra2016,2016,Ricardo Terra and Marco Tulio Valente and Nicolas Anquetil,A Lightweight Remodularization Process Based on Structural Similarity,"Proc. X Brazilian Symposium on Software Components, Architectures and Reuse (SBCARS)"
+Wareham2016,2016,Todd Wareham,On the Computational Complexity of Software (Re)Modularization: Elaborations and Opportunities,Proc. 9th EAI Int. Conference on Bio-inspired Information and Communications Technologies
+Candela2016,2016,Ivano Candela and Gabriele Bavota and Barbara Russo and Rocco Oliveto,Using Cohesion and Coupling for Software Remodularization,ACM Trans. Software Engineering and Methodology
+Mkaouer2015,2015,Mohamed Wiem Mkaouer and Marouane Kessentini and Adnan Shaout and Patrice Koligheu and Slim Bechikh and Kalyanmoy Deb and Ali Ouni,Many-Objective Software Remodularization Using NSGA-III,ACM Trans. Software Engineering and Methodology
+Lang2014,2015,F. Lang and A. Fink,Learning from the Metaheuristics: Protocols for Automated Negotiations,Group Decision and Negotiation
+Scholtes2014,2014,Ingo Scholtes and Marcelo Zanetti and Claudio J. Tessone and Frank Schweitzer,Automated Software Remodularization Based on Move Refactoring: A Complex Systems Approach,Proc. 13th Int. Conference on Modularity
+Torres2014,2014,"Torres, Romina and Biscay, Diana and Salas, Rodrigo and Cornejo, Oscar and Aliquintuy, Marcelo and Astudillo, Hernán",2014 33rd International Conference of the Chilean Computer Science Society (SCCC),2014 33rd International Conference of the Chilean Computer Science Society (SCCC)
+Ibrahim2014,2014,"Ibrahim, A. and Rayside, D. and Kashef, R.",2014 IEEE 27th Canadian Conference on Electrical and Computer Engineering (CCECE),2014 IEEE 27th Canadian Conference on Electrical and Computer Engineering (CCECE)
+Santos2014,2014,G. Santos and M. Tulio Valente and N. Anquetil,Remodularization Analysis Using Semantic Clustering,"Proc. IEEE Conference on Software Maintenance, Reengineering, and Reverse Engineering (CSMR-WCRE)"
+Naseem2013,2013,R. Naseem and O. Maqbool and S. Muhammad,Cooperative Clustering for Software Modularization,Journal of Systems and Software
+Bavota2013,2013,Gabriele Bavota and Andrea De Lucia and Andrian Marcus and Rocco Oliveto,Using Structural and Semantic Measures to Improve Software Modularization,Empirical Software Engineering
+Torres2012,2012,R. Torres and D. Rivera and H. Astudillo,Web Service Compositions Which Emerge from Virtual Organizations with Fair Agreements,Lecture Notes in Computer Science
+MacCormack2012,2012,Alan MacCormack and John Rusnak and Carliss Y. Baldwin,Exploring the Duality between Product and Organizational Architectures: A Test of the Mirroring Hypothesis,Research Policy
+Chaimontree2011,2011,S. Chaimontree and K. Atkinson and F. Coenen,A Multi-Agent Based Approach to Clustering: Harnessing the Power of Agents,Lecture Notes in Computer Science
+Ghosh2011,2011,Joydeep Ghosh and Ayan Acharya,Cluster Ensembles,Wiley Interdisciplinary Reviews: Data Mining and Knowledge Discovery
+Praditwong2011,2011,Kata Praditwong and Mark Harman and Xin Yao,Software Module Clustering as a Multi-Objective Search Problem,IEEE Trans. Software Engineering
+Anquetil2011,2011,Nicolas Anquetil and Jannik Laval,Legacy Software Restructuring: Analyzing a Concrete Case,Proc. 15th European Conference on Software Maintenance and Reengineering (CSMR)
+Li2016,2010,"Li, Zhongkui and Duan, Zhisheng and Chen, Guanrong and Huang, Lin",Consensus of Multiagent Systems and Synchronization of Complex Networks: A Unified Viewpoint,IEEE Transactions on Circuits and Systems I: Regular Papers
+Vasa2010,2010,Rajesh Vasa,Helix -- Software Evolution Data Set,
+Bavota2010,2010,Gabriele Bavota and Andrea De Lucia and Andrian Marcus and Rocco Oliveto,Software Re-Modularization Based on Structural and Semantic Metrics,Proc. 17th Working Conference on Reverse Engineering (WCRE)
+Li2009,2009,"Li, Wenjun and Dai, Huaiyu",Cluster-based distributed consensus,IEEE Transactions on Wireless Communications
+Nagappan2008,2008,Nachiappan Nagappan and Brendan Murphy and Victor Basili,The Influence of Organizational Structure on Software Quality: An Empirical Case Study,Proc. 30th Int. Conference on Software Engineering (ICSE)
+Cataldo2008,2008,Marcelo Cataldo and James D. Herbsleb and Kathleen M. Carley,Socio-Technical Congruence: A Framework for Assessing the Impact of Technical and Work Dependencies on Software Quality,Proc. 2nd ACM-IEEE Int. Symposium on Empirical Software Engineering and Measurement (ESEM)
+Mitchell2007,2007,Brian S. Mitchell and Spiros Mancoridis,On the Evaluation of the Bunch Search-Based Software Modularization Algorithm,Soft Computing
+Kitchenham2007,2007,Barbara Kitchenham and Stuart Charters,Guidelines for performing Systematic Literature Reviews in Software Engineering,EBSE Technical Report
+Mitchell2006,2006,Brian S. Mitchell and Spiros Mancoridis,On the Automatic Modularization of Software Systems Using the Bunch Tool,IEEE Trans. Software Engineering
+Andritsos2005,2005,"Andritsos, P. and Tzerpos, V.",Information-theoretic software clustering,IEEE Transactions on Software Engineering
+Topchy2005,2005,Alexander Topchy and Anil K. Jain and William Punch,Clustering Ensembles: Models of Consensus and Weak Partitions,IEEE Trans. Pattern Analysis and Machine Intelligence
+Mahdavi2003,2003,Kiarash Mahdavi and Mark Harman and Robert M. Hierons,A Multiple Hill Climbing Approach to Software Module Clustering,Proc. Int. Conference on Software Maintenance (ICSM)
+Rahwan2003,2003,Iyad Rahwan and Peter McBurney and Liz Sonenberg,Towards a Theory of Negotiation Strategy (A Preliminary Report),Proc. AAMAS Workshop on Agent Communication Languages and Conversation Policies
+Endriss2003,2003,Ulrich Endriss and Nicolas Maudet and Fariba Sadri and Francesca Toni,Protocol Conformance for Logic-based Agents,International Joint Conference on Artificial Intelligence
+Ren2002,2002,Z. Ren and C. J. Anumba and O. O. Ugwu,Negotiation in a multi-agent system for construction claims negotiation,Applied Artificial Intelligence
+Ghosh2002,2002,"Strehl, Alexander and Ghosh, Joydeep",Cluster ensembles—a knowledge reuse framework for combining multiple partitions,Journal of Machine Learning Research
+Mitchell2002,2002,Brian S. Mitchell and Spiros Mancoridis,Using Heuristic Search Techniques to Extract Design Abstractions from Source Code,Proc. Genetic and Evolutionary Computation Conference (GECCO)
+Tzerpos2000,2000,"Tzerpos, Vassilios and Holt, R. C.",ACDC: An Algorithm for Comprehension-Driven Clustering,Proceedings of the Seventh Working Conference on Reverse Engineering (WCRE'00)
+Tzerpos1999,1999,Vassilios Tzerpos and Richard C. Holt,MoJo: A Distance Metric for Software Clusterings,Proc. 6th Working Conference on Reverse Engineering (WCRE)
+Anquetil1999,1999,Nicolas Anquetil and Timothy C. Lethbridge,Experiments with Clustering as a Software Remodularization Method,Proc. Sixth Working Conference on Reverse Engineering
+Rosenschein1994Book,1994,Jeffrey S. Rosenschein and Gilad Zlotkin,Rules of Encounter: Designing Conventions for Automated Negotiation Among Computers,
+Rosenschein1994AI,1994,Jeffrey S. Rosenschein and Gilad Zlotkin,Designing Conventions for Automated Negotiation,AI Magazine
